@@ -17,7 +17,7 @@ pipeline {
         stage('Docker Login') {
             steps {
                 withCredentials([usernamePassword(
-                    credentialsId: 'docker-hub-cred',
+                    credentialsId: 'docker-hub-credm',
                     usernameVariable: 'USER',
                     passwordVariable: 'PASS'
                 )]) {
